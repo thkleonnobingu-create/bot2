@@ -1,0 +1,38 @@
+{
+    "1458355963362017452": {
+        "Passive": "SSS"
+    },
+    "1276235308144529541": {
+        "Passive": "SSS"
+    },
+    "626404653139099648": {
+        "M1 Catch": "UNDETECTABLE"
+    },
+    "1020696715621318696": {
+        "Passive": "Rank SSR+",
+        "M1 Trade": "S",
+        "Rush": "S",
+        "Counter Dash": "SR+",
+        "M1 Catch": "S",
+        "Tech Combo": "SS",
+        "feat": "MQT 10 - 8 WES"
+    },
+    "737288562025955359": {
+        "Rush": "LR+"
+    },
+    "864429422622015508": {
+        "M1 Catch": "UNDETECTABLE",
+        "Counter Dash": "Rank EX",
+        "Rush": "Rank LR+",
+        "Passive": "Rank XX",
+        "M1 Trade": "Rank MR+",
+        "Tech": "Rank DX",
+        "Block": "Rank UR+",
+        "Reflex": "Rank X",
+        "Combat IQ": "SSR+",
+        "Creativity": "SSS+"
+    },
+    "1218731753041039360": {
+        "Counter Dash": "Rank EX"
+    }
+}

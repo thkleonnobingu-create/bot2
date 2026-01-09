@@ -1,0 +1,8 @@
+discord.py
+python-dotenv
+Pillow
+motor
+dnspython
+aiohttp
+Flask
+
